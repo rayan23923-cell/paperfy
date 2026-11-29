@@ -1,0 +1,17 @@
+{
+  "name": "ورقة · قارئ PDF إلى نص",
+  "short_name": "ورقة",
+  "description": "حوّل ملفات PDF والصور إلى نص قابل للقراءة والاستماع والمشاركة.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdfaf3",
+  "theme_color": "#1f6f5c",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
